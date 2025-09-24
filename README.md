@@ -1,1 +1,0 @@
-# project-supermarket-for-lap-2-it-313
