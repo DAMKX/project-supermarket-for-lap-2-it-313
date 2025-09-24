@@ -1,0 +1,64 @@
+
+/* تنسيق العنوان الرئيسي */
+h1 {
+  color: darkgreen;       /* اللون أخضر غامق */
+  text-align: center;     /* توسيط النص */
+}
+
+/* تنسيق الفقرة */
+p {
+  color: #000000;            /* اللون رمادي غامق */
+  font-size: 20px;        /* حجم الخط */
+  text-align: center;     /* توسيط النص */
+}
+h2 {
+  color: rgb(0, 0, 0);           /* يخلي النص أخضر */
+  text-align: center;     /* يوسّط النص */
+  font-size: 24px;        /* يكبّر الخط */
+}
+/* تنسيق القائمة */
+ul {
+  list-style-type: square; /* مربعات بدال النقاط */
+  background-color: #c1bfbf; /* خلفية فاتحة */
+  padding: 20px;
+  width: 200px;
+  margin: 0 auto;          /* توسيط القائمة داخل الصفحة */
+  text-align: center;
+}
+
+/* تنسيق الجدول */
+table {
+  width: 50%;              /* الجدول ياخذ نصف عرض الصفحة */
+  margin: 20px auto;       /* وضع الجدول في الوسط */
+  border-collapse: collapse; /* دمج حدود الخلايا */
+}
+
+th, td {
+  border: 1px solid black; /* خط أسود حول كل خلية */
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: lightgray; /* لون الخلفية للرؤوس */
+}
+
+/* تنسيق الصورة */
+img {
+  display: block;
+  margin: 20px auto;       /* توسيط الصورة */
+  border-radius: 10px;     /* تدوير الزوايا */
+}
+
+/* تنسيق الرابط */
+a {
+  display: block;
+  margin-top: 20px;
+  color: rgb(0, 0, 0);          /* اللون أحمر غامق */
+  text-decoration: none;   /* إزالة الخط من تحت الرابط */
+  text-align: center;
+}
+
+a:hover {
+  color: orange;           /* عند المرور يتحول للون برتقالي */
+}
